@@ -1,7 +1,7 @@
 {
     "version":            "1.2",
     "project_name":       "lucsc-Robot",
-    "project_version":    "v5.5.3",
+    "project_version":    "b50a5b4-dirty",
     "project_path":       "C:/Espressif/frameworks/esp-idf-v5.5.3/lucsc-Robot",
     "idf_path":           "C:/Espressif/frameworks/esp-idf-v5.5.3",
     "build_dir":          "C:/Espressif/frameworks/esp-idf-v5.5.3/lucsc-Robot/build",
@@ -1240,7 +1240,7 @@
             "managed_reqs": [],
             "managed_priv_reqs": [],
             "file": "C:/Espressif/frameworks/esp-idf-v5.5.3/lucsc-Robot/build/esp-idf/main/libmain.a",
-            "sources": [ "C:/Espressif/frameworks/esp-idf-v5.5.3/lucsc-Robot/main/lucsc-Robot.c" ],
+            "sources": [ "C:/Espressif/frameworks/esp-idf-v5.5.3/lucsc-Robot/main/main.c", "C:/Espressif/frameworks/esp-idf-v5.5.3/lucsc-Robot/main/motor_driver.c" ],
             "include_dirs": [ "." ]
         },
         "mbedtls": {

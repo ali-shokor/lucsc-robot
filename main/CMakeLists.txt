@@ -1,2 +1,4 @@
-idf_component_register(SRCS "lucsc-Robot.c"
-                    INCLUDE_DIRS ".")
+idf_component_register(
+    SRCS "main.c" "motor_driver.c"
+    INCLUDE_DIRS "."
+)

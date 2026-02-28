@@ -1,0 +1,819 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Espressif\frameworks\esp-idf-v5.5.3\tools/idf_monitor.py -p COM11 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Espressif\frameworks\esp-idf-v5.5.3\lucsc-Robot\build\lucsc-Robot.elf C:\Espressif\frameworks\esp-idf-v5.5.3\lucsc-Robot\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Espressif\frameworks\esp-idf-v5.5.3\tools\idf.py' '-p' 'COM11'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6280
+load:0x40078000,len:15864
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (27) boot: ESP-IDF v5.5.3 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Feb 27 2026 14:01:20[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v3.1[0m
+[0;32mI (32) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (35) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0a0c8h ( 41160) map[0m
+[0;32mI (100) esp_image: segment 1: paddr=0001a0f0 vaddr=3ffb0000 size=0288ch ( 10380) load[0m
+[0;32mI (104) esp_image: segment 2: paddr=0001c984 vaddr=40080000 size=03694h ( 13972) load[0m
+[0;32mI (110) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=11830h ( 71728) map[0m
+[0;32mI (136) esp_image: segment 4: paddr=00031858 vaddr=40083694 size=099bch ( 39356) load[0m
+[0;32mI (152) esp_image: segment 5: paddr=0003b21c vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (159) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (159) boot: Disabling RNG early entropy source...[0m
+[0;32mI (170) cpu_start: Multicore app[0m
+[0;32mI (178) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (178) cpu_start: Pro cpu start user code[0m
+[0;32mI (178) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (180) app_init: Application information:[0m
+[0;32mI (184) app_init: Project name:     lucsc-Robot[0m
+[0;32mI (188) app_init: App version:      b50a5b4-dirty[0m
+[0;32mI (193) app_init: Compile time:     Feb 27 2026 15:30:59[0m
+[0;32mI (198) app_init: ELF file SHA256:  79c2bc36a...[0m
+[0;32mI (202) app_init: ESP-IDF:          v5.5.3[0m
+[0;32mI (206) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (210) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (214) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (218) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (224) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (229) heap_init: At 3FFB31B0 len 0002CE50 (179 KiB): DRAM[0m
+[0;32mI (234) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (240) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (245) heap_init: At 4008D050 len 00012FB0 (75 KiB): IRAM[0m
+[0;33mW (252) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (263) spi_flash: detected chip: generic[0m
+[0;32mI (267) spi_flash: flash io: dio[0m
+W (270) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.
+[0;32mI (283) main_task: Started on CPU0[0m
+[0;32mI (293) main_task: Calling app_main()[0m
+[0;32mI (293) MAIN: Starting Motor Test...[0m
+[0;32mI (293) MOTOR: Motor driver initialized[0m
+[0;32mI (293) MOTOR: Forward[0m
+[0;32mI (3293) MOTOR: Backward[0m
+[0;32mI (6293) MOTOR: Turn Left[0m
+[0;32mI (9293) MOTOR: Turn Right[0m
+[0;32mI (12293) MOTOR: Spin Left[0m
+[0;32mI (15293) MOTOR: Spin Right[0m
+[0;32mI (18293) MOTOR: Stop[0m
+[0;32mI (21293) MOTOR: Forward[0m
+[0;32mI (24293) MOTOR: Backward[0m
+[0;32mI (27293) MOTOR: Turn Left[0m
+[0;32mI (30293) MOTOR: Turn Right[0m
+[0;32mI (33293) MOTOR: Spin Left[0m
+[0;32mI (36293) MOTOR: Spin Right[0m
+[0;32mI (39293) MOTOR: Stop[0m
+[0;32mI (42293) MOTOR: Forward[0m
+[0;32mI (45293) MOTOR: Backward[0m
+[0;32mI (48293) MOTOR: Turn Left[0m
+[0;32mI (51293) MOTOR: Turn Right[0m
+[0;32mI (54293) MOTOR: Spin Left[0m
+[0;32mI (57293) MOTOR: Spin Right[0m
+[0;32mI (60293) MOTOR: Stop[0m
+[0;32mI (63293) MOTOR: Forward[0m
+[0;32mI (66293) MOTOR: Backward[0m
+[0;32mI (69293) MOTOR: Turn Left[0m
+[0;32mI (72293) MOTOR: Turn Right[0m
+[0;32mI (75293) MOTOR: Spin Left[0m
+[0;32mI (78293) MOTOR: Spin Right[0m
+[0;32mI (81293) MOTOR: Stop[0m
+[0;32mI (84293) MOTOR: Forward[0m
+[0;32mI (87293) MOTOR: Backward[0m
+[0;32mI (90293) MOTOR: Turn Left[0m
+[0;32mI (93293) MOTOR: Turn Right[0m
+[0;32mI (96293) MOTOR: Spin Left[0m
+[0;32mI (99293) MOTOR: Spin Right[0m
+[0;32mI (102293) MOTOR: Stop[0m
+[0;32mI (105293) MOTOR: Forward[0m
+[0;32mI (108293) MOTOR: Backward[0m
+[0;32mI (111293) MOTOR: Turn Left[0m
+[0;32mI (114293) MOTOR: Turn Right[0m
+[0;32mI (117293) MOTOR: Spin Left[0m
+[0;32mI (120293) MOTOR: Spin Right[0m
+[0;32mI (123293) MOTOR: Stop[0m
+[0;32mI (126293) MOTOR: Forward[0m
+[0;32mI (129293) MOTOR: Backward[0m
+[0;32mI (132293) MOTOR: Turn Left[0m
+[0;32mI (135293) MOTOR: Turn Right[0m
+[0;32mI (138293) MOTOR: Spin Left[0m
+[0;32mI (141293) MOTOR: Spin Right[0m
+[0;32mI (144293) MOTOR: Stop[0m
+[0;32mI (147293) MOTOR: Forward[0m
+[0;32mI (150293) MOTOR: Backward[0m
+[0;32mI (153293) MOTOR: Turn Left[0m
+[0;32mI (156293) MOTOR: Turn Right[0m
+[0;32mI (159293) MOTOR: Spin Left[0m
+[0;32mI (162293) MOTOR: Spin Right[0m
+[0;32mI (165293) MOTOR: Stop[0m
+[0;32mI (168293) MOTOR: Forward[0m
+[0;32mI (171293) MOTOR: Backward[0m
+[0;32mI (174293) MOTOR: Turn Left[0m
+[0;32mI (177293) MOTOR: Turn Right[0m
+[0;32mI (180293) MOTOR: Spin Left[0m
+[0;32mI (183293) MOTOR: Spin Right[0m
+[0;32mI (186293) MOTOR: Stop[0m
+[0;32mI (189293) MOTOR: Forward[0m
+[0;32mI (192293) MOTOR: Backward[0m
+[0;32mI (195293) MOTOR: Turn Left[0m
+[0;32mI (198293) MOTOR: Turn Right[0m
+[0;32mI (201293) MOTOR: Spin Left[0m
+[0;32mI (204293) MOTOR: Spin Right[0m
+[0;32mI (207293) MOTOR: Stop[0m
+[0;32mI (210293) MOTOR: Forward[0m
+[0;32mI (213293) MOTOR: Backward[0m
+[0;32mI (216293) MOTOR: Turn Left[0m
+[0;32mI (219293) MOTOR: Turn Right[0m
+[0;32mI (222293) MOTOR: Spin Left[0m
+[0;32mI (225293) MOTOR: Spin Right[0m
+[0;32mI (228293) MOTOR: Stop[0m
+[0;32mI (231293) MOTOR: Forward[0m
+[0;32mI (234293) MOTOR: Backward[0m
+[0;32mI (237293) MOTOR: Turn Left[0m
+[0;32mI (240293) MOTOR: Turn Right[0m
+[0;32mI (243293) MOTOR: Spin Left[0m
+[0;32mI (246293) MOTOR: Spin Right[0m
+[0;32mI (249293) MOTOR: Stop[0m
+ y����-"�ѕ���� was triggered
+
+
+ets Jul 29 2019 12:21:46
+
+rst:0x3 (SW_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6280
+load:0x40078000,len:15864
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (53) boot: ESP-IDF v5.5.3 2nd stage bootloader[0m
+[0;32mI (53) boot: compile time Feb 27 2026 14:01:20[0m
+[0;32mI (53) boot: Multicore bootloader[0m
+[0;32mI (55) boot: chip revision: v3.1[0m
+[0;32mI (58) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (61) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (65) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (68) boot: Enabling RNG early entropy source...[0m
+[0;32mI (73) boot: Partition Table:[0m
+[0;32mI (76) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (82) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (88) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (95) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (101) boot: End of partition table[0m
+[0;32mI (105) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0a0c8h ( 41160) map[0m
+[0;32mI (126) esp_image: segment 1: paddr=0001a0f0 vaddr=3ffb0000 size=0288ch ( 10380) load[0m
+[0;32mI (131) esp_image: segment 2: paddr=0001c984 vaddr=40080000 size=03694h ( 13972) load[0m
+[0;32mI (136) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=11830h ( 71728) map[0m
+[0;32mI (162) esp_image: segment 4: paddr=00031858 vaddr=40083694 size=099bch ( 39356) load[0m
+[0;32mI (178) esp_image: segment 5: paddr=0003b21c vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (185) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (185) boot: Disabling RNG early entropy source...[0m
+[0;32mI (196) cpu_start: Multicore app[0m
+[0;32mI (204) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (205) cpu_start: Pro cpu start user code[0m
+[0;32mI (205) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (206) app_init: Application information:[0m
+[0;32mI (210) app_init: Project name:     lucsc-Robot[0m
+[0;32mI (214) app_init: App version:      b50a5b4-dirty[0m
+[0;32mI (219) app_init: Compile time:     Feb 27 2026 15:30:59[0m
+[0;32mI (224) app_init: ELF file SHA256:  79c2bc36a...[0m
+[0;32mI (228) app_init: ESP-IDF:          v5.5.3[0m
+[0;32mI (232) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (236) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (240) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (244) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (250) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (255) heap_init: At 3FFB31B0 len 0002CE50 (179 KiB): DRAM[0m
+[0;32mI (260) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (266) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+I (271) heap_init: At 4008D050 len 00012FB0 (75 KiB): IRAM
+[0;33mW (278) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (290) spi_flash: detected chip: generic[0m
+[0;32mI (293) spi_flash: flash io: dio[0m
+[0;33mW (296) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (309) main_task: Started on CPU0[0m
+[0;32mI (319) main_task: Calling app_main()[0m
+[0;32mI (319) MAIN: Starting Motor Test...[0m
+[0;32mI (319) MOTOR: Motor driver initialized[0m
+[0;32mI (319) MOTOR: Forward[0m
+[0;32mI (3319) MOTOR: Backward[0m
+[0;32mI (6319) MOTOR: Turn Left[0m
+[0;32mI (9319) MOTOR: Turn Right[0m
+[0;32mI (12319) MOTOR: Spin Left[0m
+[0;32mI (15319) MOTOR: Spin Right[0m
+[0;32mI (18319) MOTOR: Stop[0m
+[0;32mI (21319) MOTOR: Forward[0m
+[0;32mI (24319) MOTOR: Backward[0m
+[0;32mI (27319) MOTOR: Turn Left[0m
+[0;32mI (30319) MOTOR: Turn Right[0m
+[0;32mI (33319) MOTOR: Spin Left[0m
+[0;32mI (36319) MOTOR: Spin Right[0m
+[0;32mI (39319) MOTOR: Stop[0m
+[0;32mI (42319) MOTOR: Forward[0m
+[0;32mI (45319) MOTOR: Backward[0m
+[0;32mI (48319) MOTOR: Turn Left[0m
+[0;32mI (51319) MOTOR: Turn Right[0m
+[0;32mI (54319) MOTOR: Spin Left[0m
+[0;32mI (57319) MOTOR: Spin Right[0m
+[0;32mI (60319) MOTOR: Stop[0m
+[0;32mI (63319) MOTOR: Forward[0m
+[0;32mI (66319) MOTOR: Backward[0m
+[0;32mI (69319) MOTOR: Turn Left[0m
+[0;32mI (72319) MOTOR: Turn Right[0m
+[0;32mI (75319) MOTOR: Spin Left[0m
+[0;32mI (78319) MOTOR: Spin Right[0m
+[0;32mI (81319) MOTOR: Stop[0m
+[0;32mI (84319) MOTOR: Forward[0m
+[0;32mI (87319) MOTOR: Backward[0m
+[0;32mI (90319) MOTOR: Turn Left[0m
+[0;32mI (93319) MOTOR: Turn Right[0m
+[0;32mI (96319) MOTOR: Spin Left[0m
+[0;32mI (99319) MOTOR: Spin Right[0m
+[0;32mI (102319) MOTOR: Stop[0m
+[0;32mI (105319) MOTOR: Forward[0m
+[0;32mI (108319) MOTOR: Backward[0m
+[0;32mI (111319) MOTOR: Turn Left[0m
+[0;32mI (114319) MOTOR: Turn Right[0m
+[0;32mI (117319) MOTOR: Spin Left[0m
+[0;32mI (120319) MOTOR: Spin Right[0m
+[0;32mI (123319) MOTOR: Stop[0m
+[0;32mI (126319) MOTOR: Forward[0m
+[0;32mI (129319) MOTOR: Backward[0m
+[0;32mI (132319) MOTOR: Turn Left[0m
+[0;32mI (135319) MOTOR: Turn Right[0m
+[0;32mI (138319) MOTOR: Spin Left[0m
+[0;32mI (141319) MOTOR: Spin Right[0m
+[0;32mI (144319) MOTOR: Stop[0m
+[0;32mI (147319) MOTOR: Forward[0m
+[0;32mI (150319) MOTOR: Backward[0m
+[0;32mI (153319) MOTOR: Turn Left[0m
+[0;32mI (156319) MOTOR: Turn Right[0m
+[0;32mI (159319) MOTOR: Spin Left[0m
+[0;32mI (162319) MOTOR: Spin Right[0m
+[0;32mI (165319) MOTOR: Stop[0m
+[0;32mI (168319) MOTOR: Forward[0m
+[0;32mI (171319) MOTOR: Backward[0m
+[0;32mI (174319) MOTOR: Turn Left[0m
+[0;32mI (177319) MOTOR: Turn Right[0m
+[0;32mI (180319) MOTOR: Spin Left[0m
+[0;32mI (183319) MOTOR: Spin Right[0m
+[0;32mI (186319) MOTOR: Stop[0m
+[0;32mI (189319) MOTOR: Forward[0m
+[0;32mI (192319) MOTOR: Backward[0m
+[0;32mI (195319) MOTOR: Turn Left[0m
+[0;32mI (198319) MOTOR: Turn Right[0m
+[0;32mI (201319) MOTOR: Spin Left[0m
+[0;32mI (204319) MOTOR: Spin Right[0m
+[0;32mI (207319) MOTOR: Stop[0m
+[0;32mI (210319) MOTOR: Forward[0m
+[0;32mI (213319) MOTOR: Backward[0m
+[0;32mI (216319) MOTOR: Turn Left[0m
+[0;32mI (219319) MOTOR: Turn Right[0m
+[0;32mI (222319) MOTOR: Spin Left[0m
+[0;32mI (225319) MOTOR: Spin Right[0m
+[0;32mI (228319) MOTOR: Stop[0m
+[0;32mI (231319) MOTOR: Forward[0m
+[0;32mI (234319) MOTOR: Backward[0m
+[0;32mI (237319) MOTOR: Turn Left[0m
+[0;32mI (240319) MOTOR: Turn Right[0m
+[0;32mI (243319) MOTOR: Spin Left[0m
+[0;32mI (246319) MOTOR: Spin Right[0m
+[0;32mI (249319) MOTOR: Stop[0m
+[0;32mI (252319) MOTOR: Forward[0m
+[0;32mI (255319) MOTOR: Backward[0m
+[0;32mI (258319) MOTOR: Turn Left[0m
+[0;32mI (261319) MOTOR: Turn Right[0m
+[0;32mI (264319) MOTOR: Spin Left[0m
+[0;32mI (267319) MOTOR: Spin Right[0m
+[0;32mI (270319) MOTOR: Stop[0m
+[0;32mI (273319) MOTOR: Forward[0m
+[0;32mI (276319) MOTOR: Backward[0m
+[0;32mI (279319) MOTOR: Turn Left[0m
+[0;32mI (282319) MOTOR: Turn Right[0m
+[0;32mI (285319) MOTOR: Spin Left[0m
+[0;32mI (288319) MOTOR: Spin Right[0m
+[0;32mI (291319) MOTOR: Stop[0m
+[0;32mI (294319) MOTOR: Forward[0m
+[0;32mI (297319) MOTOR: Backward[0m
+[0;32mI (300319) MOTOR: Turn Left[0m
+[0;32mI (303319) MOTOR: Turn Right[0m
+[0;32mI (306319) MOTOR: Spin Left[0m
+[0;32mI (309319) MOTOR: Spin Right[0m
+[0;32mI (312319) MOTOR: Stop[0m
+[0;32mI (315319) MOTOR: Forward[0m
+[0;32mI (318319) MOTOR: Backward[0m
+[0;32mI (321319) MOTOR: Turn Left[0m
+[0;32mI (324319) MOTOR: Turn Right[0m
+[0;32mI (327319) MOTOR: Spin Left[0m
+[0;32mI (330319) MOTOR: Spin Right[0m
+[0;32mI (333319) MOTOR: Stop[0m
+[0;32mI (336319) MOTOR: Forward[0m
+[0;32mI (339319) MOTOR: Backward[0m
+[0;32mI (342319) MOTOR: Turn Left[0m
+[0;32mI (345319) MOTOR: Turn Right[0m
+[0;32mI (348319) MOTOR: Spin Left[0m
+[0;32mI (351319) MOTOR: Spin Right[0m
+[0;32mI (354319) MOTOR: Stop[0m
+[0;32mI (357319) MOTOR: Forward[0m
+[0;32mI (360319) MOTOR: Backward[0m
+[0;32mI (363319) MOTOR: Turn Left[0m
+[0;32mI (366319) MOTOR: Turn Right[0m
+[0;32mI (369319) MOTOR: Spin Left[0m
+[0;32mI (372319) MOTOR: Spin Right[0m
+[0;32mI (375319) MOTOR: Stop[0m
+[0;32mI (378319) MOTOR: Forward[0m
+[0;32mI (381319) MOTOR: Backward[0m
+[0;32mI (384319) MOTOR: Turn Left[0m
+[0;32mI (387319) MOTOR: Turn Right[0m
+[0;32mI (390319) MOTOR: Spin Left[0m
+[0;32mI (393319) MOTOR: Spin Right[0m
+[0;32mI (396319) MOTOR: Stop[0m
+[0;32mI (399319) MOTOR: Forward[0m
+[0;32mI (402319) MOTOR: Backward[0m
+[0;32mI (405319) MOTOR: Turn Left[0m
+[0;32mI (408319) MOTOR: Turn Right[0m
+[0;32mI (411319) MOTOR: Spin Left[0m
+[0;32mI (414319) MOTOR: Spin Right[0m
+[0;32mI (417319) MOTOR: Stop[0m
+[0;32mI (420319) MOTOR: Forward[0m
+[0;32mI (423319) MOTOR: Backward[0m
+[0;32mI (426319) MOTOR: Turn Left[0m
+[0;32mI (429319) MOTOR: Turn Right[0m
+[0;32mI (432319) MOTOR: Spin Left[0m
+[0;32mI (435319) MOTOR: Spin Right[0m
+[0;32mI (438319) MOTOR: Stop[0m
+[0;32mI (441319) MOTOR: Forward[0m
+[0;32mI (444319) MOTOR: Backward[0m
+[0;32mI (447319) MOTOR: Turn Left[0m
+[0;32mI (450319) MOTOR: Turn Right[0m
+[0;32mI (453319) MOTOR: Spin Left[0m
+[0;32mI (456319) MOTOR: Spin Right[0m
+[0;32mI (459319) MOTOR: Stop[0m
+[0;32mI (462319) MOTOR: Forward[0m
+[0;32mI (465319) MOTOR: Backward[0m
+[0;32mI (468319) MOTOR: Turn Left[0m
+[0;32mI (471319) MOTOR: Turn Right[0m
+[0;32mI (474319) MOTOR: Spin Left[0m
+[0;32mI (477319) MOTOR: Spin Right[0m
+[0;32mI (480319) MOTOR: Stop[0m
+[0;32mI (483319) MOTOR: Forward[0m
+[0;32mI (486319) MOTOR: Backward[0m
+[0;32mI (489319) MOTOR: Turn Left[0m
+[0;32mI (492319) MOTOR: Turn Right[0m
+[0;32mI (495319) MOTOR: Spin Left[0m
+[0;32mI (498319) MOTOR: Spin Right[0m
+[0;32mI (501319) MOTOR: Stop[0m
+[0;32mI (504319) MOTOR: Forward[0m
+[0;32mI (507319) MOTOR: Backward[0m
+[0;32mI (510319) MOTOR: Turn Left[0m
+[0;32mI (513319) MOTOR: Turn Right[0m
+[0;32mI (516319) MOTOR: Spin Left[0m
+[0;32mI (519319) MOTOR: Spin Right[0m
+[0;32mI (522319) MOTOR: Stop[0m
+[0;32mI (525319) MOTOR: Forward[0m
+[0;32mI (528319) MOTOR: Backward[0m
+[0;32mI (531319) MOTOR: Turn Left[0m
+[0;32mI (534319) MOTOR: Turn Right[0m
+[0;32mI (537319) MOTOR: Spin Left[0m
+[0;32mI (540319) MOTOR: Spin Right[0m
+[0;32mI (543319) MOTOR: Stop[0m
+[0;32mI (546319) MOTOR: Forward[0m
+[0;32mI (549319) MOTOR: Backward[0m
+[0;32mI (552319) MOTOR: Turn Left[0m
+[0;32mI (555319) MOTOR: Turn Right[0m
+[0;32mI (558319) MOTOR: Spin Left[0m
+[0;32mI (561319) MOTOR: Spin Right[0m
+[0;32mI (564319) MOTOR: Stop[0m
+[0;32mI (567319) MOTOR: Forward[0m
+[0;32mI (570319) MOTOR: Backward[0m
+[0;32mI (573319) MOTOR: Turn Left[0m
+[0;32mI (576319) MOTOR: Turn Right[0m
+[0;32mI (579319) MOTOR: Spin Left[0m
+[0;32mI (582319) MOTOR: Spin Right[0m
+[0;32mI (585319) MOTOR: Stop[0m
+[0;32mI (588319) MOTOR: Forward[0m
+[0;32mI (591319) MOTOR: Backward[0m
+[0;32mI (594319) MOTOR: Turn Left[0m
+[0;32mI (597319) MOTOR: Turn Right[0m
+[0;32mI (600319) MOTOR: Spin Left[0m
+[0;32mI (603319) MOTOR: Spin Right[0m
+[0;32mI (606319) MOTOR: Stop[0m
+[0;32mI (609319) MOTOR: Forward[0m
+[0;32mI (612319) MOTOR: Backward[0m
+[0;32mI (615319) MOTOR: Turn Left[0m
+[0;32mI (618319) MOTOR: Turn Right[0m
+[0;32mI (621319) MOTOR: Spin Left[0m
+[0;32mI (624319) MOTOR: Spin Right[0m
+[0;32mI (627319) MOTOR: Stop[0m
+[0;32mI (630319) MOTOR: Forward[0m
+[0;32mI (633319) MOTOR: Backward[0m
+[0;32mI (636319) MOTOR: Turn Left[0m
+[0;32mI (639319) MOTOR: Turn Right[0m
+[0;32mI (642319) MOTOR: Spin Left[0m
+[0;32mI (645319) MOTOR: Spin Right[0m
+[0;32mI (648319) MOTOR: Stop[0m
+[0;32mI (651319) MOTOR: Forward[0m
+[0;32mI (654319) MOTOR: Backward[0m
+[0;32mI (657319) MOTOR: Turn Left[0m
+[0;32mI (660319) MOTOR: Turn Right[0m
+[0;32mI (663319) MOTOR: Spin Left[0m
+[0;32mI (666319) MOTOR: Spin Right[0m
+[0;32mI (669319) MOTOR: Stop[0m
+[0;32mI (672319) MOTOR: Forward[0m
+[0;32mI (675319) MOTOR: Backward[0m
+[0;32mI (678319) MOTOR: Turn Left[0m
+[0;32mI (681319) MOTOR: Turn Right[0m
+[0;32mI (684319) MOTOR: Spin Left[0m
+[0;32mI (687319) MOTOR: Spin Right[0m
+[0;32mI (690319) MOTOR: Stop[0m
+[0;32mI (693319) MOTOR: Forward[0m
+[0;32mI (696319) MOTOR: Backward[0m
+[0;32mI (699319) MOTOR: Turn Left[0m
+[0;32mI (702319) MOTOR: Turn Right[0m
+[0;32mI (705319) MOTOR: Spin Left[0m
+[0;32mI (708319) MOTOR: Spin Right[0m
+[0;32mI (711319) MOTOR: Stop[0m
+[0;32mI (714319) MOTOR: Forward[0m
+[0;32mI (717319) MOTOR: Backward[0m
+[0;32mI (720319) MOTOR: Turn Left[0m
+[0;32mI (723319) MOTOR: Turn Right[0m
+[0;32mI (726319) MOTOR: Spin Left[0m
+[0;32mI (729319) MOTOR: Spin Right[0m
+[0;32mI (732319) MOTOR: Stop[0m
+[0;32mI (735319) MOTOR: Forward[0m
+[0;32mI (738319) MOTOR: Backward[0m
+[0;32mI (741319) MOTOR: Turn Left[0m
+[0;32mI (744319) MOTOR: Turn Right[0m
+[0;32mI (747319) MOTOR: Spin Left[0m
+[0;32mI (750319) MOTOR: Spin Right[0m
+[0;32mI (753319) MOTOR: Stop[0m
+[0;32mI (756319) MOTOR: Forward[0m
+[0;32mI (759319) MOTOR: Backward[0m
+[0;32mI (762319) MOTOR: Turn Left[0m
+[0;32mI (765319) MOTOR: Turn Right[0m
+[0;32mI (768319) MOTOR: Spin Left[0m
+[0;32mI (771319) MOTOR: Spin Right[0m
+[0;32mI (774319) MOTOR: Stop[0m
+[0;32mI (777319) MOTOR: Forward[0m
+[0;32mI (780319) MOTOR: Backward[0m
+[0;32mI (783319) MOTOR: Turn Left[0m
+[0;32mI (786319) MOTOR: Turn Right[0m
+[0;32mI (789319) MOTOR: Spin Left[0m
+[0;32mI (792319) MOTOR: Spin Right[0m
+[0;32mI (795319) MOTOR: Stop[0m
+[0;32mI (798319) MOTOR: Forward[0m
+[0;32mI (801319) MOTOR: Backward[0m
+[0;32mI (804319) MOTOR: Turn Left[0m
+[0;32mI (807319) MOTOR: Turn Right[0m
+[0;32mI (810319) MOTOR: Spin Left[0m
+[0;32mI (813319) MOTOR: Spin Right[0m
+[0;32mI (816319) MOTOR: Stop[0m
+[0;32mI (819319) MOTOR: Forward[0m
+[0;32mI (822319) MOTOR: Backward[0m
+[0;32mI (825319) MOTOR: Turn Left[0m
+[0;32mI (828319) MOTOR: Turn Right[0m
+[0;32mI (831319) MOTOR: Spin Left[0m
+[0;32mI (834319) MOTOR: Spin Right[0m
+[0;32mI (837319) MOTOR: Stop[0m
+[0;32mI (840319) MOTOR: Forward[0m
+[0;32mI (843319) MOTOR: Backward[0m
+[0;32mI (846319) MOTOR: Turn Left[0m
+[0;32mI (849319) MOTOR: Turn Right[0m
+[0;32mI (852319) MOTOR: Spin Left[0m
+[0;32mI (855319) MOTOR: Spin Right[0m
+[0;32mI (858319) MOTOR: Stop[0m
+[0;32mI (861319) MOTOR: Forward[0m
+[0;32mI (864319) MOTOR: Backward[0m
+[0;32mI (867319) MOTOR: Turn Left[0m
+[0;32mI (870319) MOTOR: Turn Right[0m
+[0;32mI (873319) MOTOR: Spin Left[0m
+[0;32mI (876319) MOTOR: Spin Right[0m
+[0;32mI (879319) MOTOR: Stop[0m
+[0;32mI (882319) MOTOR: Forward[0m
+[0;32mI (885319) MOTOR: Backward[0m
+[0;32mI (888319) MOTOR: Turn Left[0m
+[0;32mI (891319) MOTOR: Turn Right[0m
+[0;32mI (894319) MOTOR: Spin Left[0m
+[0;32mI (897319) MOTOR: Spin Right[0m
+[0;32mI (900319) MOTOR: Stop[0m
+[0;32mI (903319) MOTOR: Forward[0m
+[0;32mI (906319) MOTOR: Backward[0m
+[0;32mI (909319) MOTOR: Turn Left[0m
+[0;32mI (912319) MOTOR: Turn Right[0m
+[0;32mI (915319) MOTOR: Spin Left[0m
+[0;32mI (918319) MOTOR: Spin Right[0m
+[0;32mI (921319) MOTOR: Stop[0m
+[0;32mI (924319) MOTOR: Forward[0m
+[0;32mI (927319) MOTOR: Backward[0m
+[0;32mI (930319) MOTOR: Turn Left[0m
+[0;32mI (933319) MOTOR: Turn Right[0m
+[0;32mI (936319) MOTOR: Spin Left[0m
+[0;32mI (939319) MOTOR: Spin Right[0m
+[0;32mI (942319) MOTOR: Stop[0m
+[0;32mI (945319) MOTOR: Forward[0m
+CD Brownout detector was triggered
+
+
+ets Jul 29 2019 12:21:46
+
+rst:0x3 (SW_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6280
+load:0x40078000,len:15864
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (53) boot: ESP-IDF v5.5.3 2nd stage bootloader[0m
+[0;32mI (53) boot: compile time Feb 27 2026 14:01:20[0m
+[0;32mI (53) boot: Multicore bootloader[0m
+[0;32mI (55) boot: chip revision: v3.1[0m
+[0;32mI (58) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (61) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (65) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (68) boot: Enabling RNG early entropy source...[0m
+[0;32mI (73) boot: Partition Table:[0m
+[0;32mI (76) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (82) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (88) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (95) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (101) boot: End of partition table[0m
+[0;32mI (105) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0a0c8h ( 41160) map[0m
+[0;32mI (126) esp_image: segment 1: paddr=0001a0f0 vaddr=3ffb0000 size=0288ch ( 10380) load[0m
+[0;32mI (131) esp_image: segment 2: paddr=0001c984 vaddr=40080000 size=03694h ( 13972) load[0m
+[0;32mI (136) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=11830h ( 71728) map[0m
+[0;32mI (162) esp_image: segment 4: paddr=00031858 vaddr=40083694 size=099bch ( 39356) load[0m
+[0;32mI (178) esp_image: segment 5: paddr=0003b21c vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (185) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (185) boot: Disabling RNG early entropy source...[0m
+[0;32mI (196) cpu_start: Multicore app[0m
+[0;32mI (204) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (205) cpu_start: Pro cpu start user code[0m
+[0;32mI (205) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (206) app_init: Application information:[0m
+[0;32mI (210) app_init: Project name:     lucsc-Robot[0m
+[0;32mI (214) app_init: App version:      b50a5b4-dirty[0m
+[0;32mI (219) app_init: Compile time:     Feb 27 2026 15:30:59[0m
+[0;32mI (224) app_init: ELF file SHA256:  79c2bc36a...[0m
+[0;32mI (228) app_init: ESP-IDF:          v5.5.3[0m
+[0;32mI (232) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (236) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (240) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (244) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (250) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (255) heap_init: At 3FFB31B0 len 0002CE50 (179 KiB): DRAM[0m
+[0;32mI (260) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (266) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (271) heap_init: At 4008D050 len 00012FB0 (75 KiB): IRAM[0m
+[0;33mW (278) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (290) spi_flash: detected chip: generic[0m
+[0;32mI (293) spi_flash: flash io: dio[0m
+[0;33mW (296) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (309) main_task: Started on CPU0[0m
+[0;32mI (319) main_task: Calling app_main()[0m
+[0;32mI (319) MAIN: Starting Motor Test...[0m
+[0;32mI (319) MOTOR: Motor driver initialized[0m
+[0;32mI (319) MOTOR: Forward[0m
+[0;32mI (3319) MOTOR: Backward[0m
+[0;32mI (6319) MOTOR: Turn Left[0m
+[0;32mI (9319) MOTOR: Turn Right[0m
+[0;32mI (12319) MOTOR: Spin Left[0m
+[0;32mI (15319) MOTOR: Spin Right[0m
+[0;32mI (18319) MOTOR: Stop[0m
+[0;32mI (21319) MOTOR: Forward[0m
+[0;32mI (24319) MOTOR: Backward[0m
+[0;32mI (27319) MOTOR: Turn Left[0m
+[0;32mI (30319) MOTOR: Turn Right[0m
+[0;32mI (33319) MOTOR: Spin Left[0m
+[0;32mI (36319) MOTOR: Spin Right[0m
+[0;32mI (39319) MOTOR: Stop[0m
+[0;32mI (42319) MOTOR: Forward[0m
+[0;32mI (45319) MOTOR: Backward[0m
+[0;32mI (48319) MOTOR: Turn Left[0m
+[0;32mI (51319) MOTOR: Turn Right[0m
+[0;32mI (54319) MOTOR: Spin Left[0m
+[0;32mI (57319) MOTOR: Spin Right[0m
+[0;32mI (60319) MOTOR: Stop[0m
+[0;32mI (63319) MOTOR: Forward[0m
+[0;32mI (66319) MOTOR: Backward[0m
+[0;32mI (69319) MOTOR: Turn Left[0m
+[0;32mI (72319) MOTOR: Turn Right[0m
+[0;32mI (75319) MOTOR: Spin Left[0m
+[0;32mI (78319) MOTOR: Spin Right[0m
+[0;32mI (81319) MOTOR: Stop[0m
+[0;32mI (84319) MOTOR: Forward[0m
+[0;32mI (87319) MOTOR: Backward[0m
+[0;32mI (90319) MOTOR: Turn Left[0m
+[0;32mI (93319) MOTOR: Turn Right[0m
+[0;32mI (96319) MOTOR: Spin Left[0m
+[0;32mI (99319) MOTOR: Spin Right[0m
+[0;32mI (102319) MOTOR: Stop[0m
+[0;32mI (105319) MOTOR: Forward[0m
+[0;32mI (108319) MOTOR: Backward[0m
+[0;32mI (111319) MOTOR: Turn Left[0m
+[0;32mI (114319) MOTOR: Turn Right[0m
+[0;32mI (117319) MOTOR: Spin Left[0m
+[0;32mI (120319) MOTOR: Spin Right[0m
+[0;32mI (123319) MOTOR: Stop[0m
+[0;32mI (126319) MOTOR: Forward[0m
+[0;32mI (129319) MOTOR: Backward[0m
+[0;32mI (132319) MOTOR: Turn Left[0m
+[0;32mI (135319) MOTOR: Turn Right[0m
+[0;32mI (138319) MOTOR: Spin Left[0m
+[0;32mI (141319) MOTOR: Spin Right[0m
+[0;32mI (144319) MOTOR: Stop[0m
+[0;32mI (147319) MOTOR: Forward[0m
+[0;32mI (150319) MOTOR: Backward[0m
+[0;32mI (153319) MOTOR: Turn Left[0m
+[0;32mI (156319) MOTOR: Turn Right[0m
+[0;32mI (159319) MOTOR: Spin Left[0m
+[0;32mI (162319) MOTOR: Spin Right[0m
+[0;32mI (165319) MOTOR: Stop[0m
+[0;32mI (168319) MOTOR: Forward[0m
+[0;32mI (171319) MOTOR: Backward[0m
+[0;32mI (174319) MOTOR: Turn Left[0m
+[0;32mI (177319) MOTOR: Turn Right[0m
+[0;32mI (180319) MOTOR: Spin Left[0m
+[0;32mI (183319) MOTOR: Spin Right[0m
+[0;32mI (186319) MOTOR: Stop[0m
+[0;32mI (189319) MOTOR: Forward[0m
+[0;32mI (192319) MOTOR: Backward[0m
+[0;32mI (195319) MOTOR: Turn Left[0m
+[0;32mI (198319) MOTOR: Turn Right[0m
+[0;32mI (201319) MOTOR: Spin Left[0m
+[0;32mI (204319) MOTOR: Spin Right[0m
+[0;32mI (207319) MOTOR: Stop[0m
+[0;32mI (210319) MOTOR: Forward[0m
+[0;32mI (213319) MOTOR: Backward[0m
+[0;32mI (216319) MOTOR: Turn Left[0m
+[0;32mI (219319) MOTOR: Turn Right[0m
+[0;32mI (222319) MOTOR: Spin Left[0m
+[0;32mI (225319) MOTOR: Spin Right[0m
+[0;32mI (228319) MOTOR: Stop[0m
+[0;32mI (231319) MOTOR: Forward[0m
+[0;32mI (234319) MOTOR: Backward[0m
+[0;32mI (237319) MOTOR: Turn Left[0m
+[0;32mI (240319) MOTOR: Turn Right[0m
+[0;32mI (243319) MOTOR: Spin Left[0m
+[0;32mI (246319) MOTOR: Spin Right[0m
+[0;32mI (249319) MOTOR: Stop[0m
+[0;32mI (252319) MOTOR: Forward[0m
+[0;32mI (255319) MOTOR: Backward[0m
+[0;32mI (258319) MOTOR: Turn Left[0m
+[0;32mI (261319) MOTOR: Turn Right[0m
+[0;32mI (264319) MOTOR: Spin Left[0m
+[0;32mI (267319) MOTOR: Spin Right[0m
+[0;32mI (270319) MOTOR: Stop[0m
+[0;32mI (273319) MOTOR: Forward[0m
+[0;32mI (276319) MOTOR: Backward[0m
+[0;32mI (279319) MOTOR: Turn Left[0m
+[0;32mI (282319) MOTOR: Turn Right[0m
+[0;32mI (285319) MOTOR: Spin Left[0m
+[0;32mI (288319) MOTOR: Spin Right[0m
+[0;32mI (291319) MOTOR: Stop[0m
+)=��Brownout detector was triggered
+
+
+ets Jul 29 2019 12:21:46
+
+rst:0x3 (SW_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6280
+load:0x40078000,len:15864
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (53) boot: ESP-IDF v5.5.3 2nd stage bootloader[0m
+[0;32mI (53) boot: compile time Feb 27 2026 14:01:20[0m
+[0;32mI (53) boot: Multicore bootloader[0m
+[0;32mI (55) boot: chip revision: v3.1[0m
+[0;32mI (58) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (61) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (65) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (68) boot: Enabling RNG early entropy source...[0m
+[0;32mI (73) boot: Partition Table:[0m
+[0;32mI (76) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (82) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (88) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (95) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (101) boot: End of partition table[0m
+[0;32mI (105) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0a0c8h ( 41160) map[0m
+[0;32mI (126) esp_image: segment 1: paddr=0001a0f0 vaddr=3ffb0000 size=0288ch ( 10380) load[0m
+[0;32mI (131) esp_image: segment 2: paddr=0001c984 vaddr=40080000 size=03694h ( 13972) load[0m
+[0;32mI (136) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=11830h ( 71728) map[0m
+[0;32mI (162) esp_image: segment 4: paddr=00031858 vaddr=40083694 size=099bch ( 39356) load[0m
+[0;32mI (178) esp_image: segment 5: paddr=0003b21c vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (185) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (185) boot: Disabling RNG early entropy source...[0m
+[0;32mI (196) cpu_start: Multicore app[0m
+[0;32mI (204) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (205) cpu_start: Pro cpu start user code[0m
+[0;32mI (205) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (206) app_init: Application information:[0m
+[0;32mI (210) app_init: Project name:     lucsc-Robot[0m
+[0;32mI (214) app_init: App version:      b50a5b4-dirty[0m
+[0;32mI (219) app_init: Compile time:     Feb 27 2026 15:30:59[0m
+[0;32mI (224) app_init: ELF file SHA256:  79c2bc36a...[0m
+[0;32mI (228) app_init: ESP-IDF:          v5.5.3[0m
+[0;32mI (232) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (236) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (240) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (244) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (250) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (255) heap_init: At 3FFB31B0 len 0002CE50 (179 KiB): DRAM[0m
+[0;32mI (260) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (266) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (271) heap_init: At 4008D050 len 00012FB0 (75 KiB): IRAM[0m
+[0;33mW (278) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (290) spi_flash: detected chip: generic[0m
+[0;32mI (293) spi_flash: flash io: dio[0m
+[0;33mW (296) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (309) main_task: Started on CPU0[0m
+[0;32mI (319) main_task: Calling app_main()[0m
+[0;32mI (319) MAIN: Starting Motor Test...[0m
+[0;32mI (319) MOTOR: Motor driver initialized[0m
+[0;32mI (319) MOTOR: Forward[0m
+[0;32mI (3319) MOTOR: Backward[0m
+[0;32mI (6319) MOTOR: Turn Left[0m
+[0;32mI (9319) MOTOR: Turn Right[0m
+[0;32mI (12319) MOTOR: Spin Left[0m
+[0;32mI (15319) MOTOR: Spin Right[0m
+[0;32mI (18319) MOTOR: Stop[0m
+[0;32mI (21319) MOTOR: Forward[0m
+[0;32mI (24319) MOTOR: Backward[0m
+[0;32mI (27319) MOTOR: Turn Left[0m
+[0;32mI (30319) MOTOR: Turn Right[0m
+[0;32mI (33319) MOTOR: Spin Left[0m
+(�G�P���"�)WEo was triggered
+
+
+ets Jul 29 2019 12:21:46
+
+rst:0x3 (SW_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6280
+load:0x40078000,len:15864
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (53) boot: ESP-IDF v5.5.3 2nd stage bootloader[0m
+[0;32mI (53) boot: compile time Feb 27 2026 14:01:20[0m
+[0;32mI (53) boot: Multicore bootloader[0m
+[0;32mI (55) boot: chip revision: v3.1[0m
+[0;32mI (58) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (61) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (65) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (68) boot: Enabling RNG early entropy source...[0m
+[0;32mI (73) boot: Partition Table:[0m
+[0;32mI (76) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (82) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (88) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (95) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (101) boot: End of partition table[0m
+[0;32mI (105) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0a0c8h ( 41160) map[0m
+[0;32mI (126) esp_image: segment 1: paddr=0001a0f0 vaddr=3ffb0000 size=0288ch ( 10380) load[0m
+[0;32mI (131) esp_image: segment 2: paddr=0001c984 vaddr=40080000 size=03694h ( 13972) load[0m
+[0;32mI (136) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=11830h ( 71728) map[0m
+[0;32mI (162) esp_image: segment 4: paddr=00031858 vaddr=40083694 size=099bch ( 39356) load[0m
+[0;32mI (178) esp_image: segment 5: paddr=0003b21c vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (185) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (185) boot: Disabling RNG early entropy source...[0m
+[0;32mI (196) cpu_start: Multicore app[0m
+[0;32mI (204) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (205) cpu_start: Pro cpu start user code[0m
+[0;32mI (205) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (206) app_init: Application information:[0m
+[0;32mI (210) app_init: Project name:     lucsc-Robot[0m
+[0;32mI (214) app_init: App version:      b50a5b4-dirty[0m
+[0;32mI (219) app_init: Compile time:     Feb 27 2026 15:30:59[0m
+[0;32mI (224) app_init: ELF file SHA256:  79c2bc36a...[0m
+[0;32mI (228) app_init: ESP-IDF:          v5.5.3[0m
+[0;32mI (232) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (236) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (240) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (244) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (250) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (255) heap_init: At 3FFB31B0 len 0002CE50 (179 KiB): DRAM[0m
+[0;32mI (260) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (266) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (271) heap_init: At 4008D050 len 00012FB0 (75 KiB): IRAM[0m
+[0;33mW (278) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (290) spi_flash: detected chip: generic[0m
+[0;32mI (293) spi_flash: flash io: dio[0m
+[0;33mW (296) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (309) main_task: Started on CPU0[0m
+[0;32mI (319) main_task: Calling app_main()[0m
+[0;32mI (319) MAIN: Starting Motor Test...[0m
+[0;32mI (319) MOTOR: Motor driver initialized[0m
+[0;32mI (319) MOTOR: Forward[0m
